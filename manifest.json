@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "stubleAu",
+  "version": "1.1.0",
+  "description": "Auto scroll YouTube Shorts, Facebook Reels, dan Instagram Reels dengan pilihan auto like sebelum berpindah video.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "stubleAu",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://m.youtube.com/*",
+    "https://www.facebook.com/*",
+    "https://web.facebook.com/*",
+    "https://m.facebook.com/*",
+    "https://www.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://www.facebook.com/*",
+        "https://web.facebook.com/*",
+        "https://m.facebook.com/*",
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "src/shared/settings.js",
+        "src/content/platform-adapters.js",
+        "src/content/reels-controller.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

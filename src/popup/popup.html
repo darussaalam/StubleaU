@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>stubleAu</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <svg class="brand-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#FF0000" />
+          <polygon points="9.2,5.6 16.4,9.5 9.2,13.4" fill="#FFFFFF" />
+          <polygon points="7.5,15.2 12,18.4 16.5,15.2 16.5,17 12,20.2 7.5,17" fill="#FFFFFF" />
+        </svg>
+        <h1 class="brand-name">stubleAu</h1>
+      </div>
+      <span id="master-badge" class="state-tag state-tag-off" aria-live="polite">Memuat</span>
+    </header>
+
+    <section class="primary-control" aria-labelledby="autoscroll-label">
+      <div class="control-copy">
+        <label id="autoscroll-label" class="primary-title" for="toggle-autoscroll">
+          Auto Scroll
+        </label>
+        <p id="autoscroll-hint" class="control-desc">
+          Gulir otomatis ke video berikutnya saat pemutaran selesai.
+        </p>
+      </div>
+      <button
+        id="toggle-autoscroll"
+        type="button"
+        class="switch-btn"
+        role="switch"
+        aria-checked="false"
+        aria-labelledby="autoscroll-label"
+        disabled
+      >
+        <span class="switch-track" aria-hidden="true">
+          <span class="switch-thumb"></span>
+        </span>
+      </button>
+    </section>
+
+    <section class="secondary-setting" aria-labelledby="autolike-label">
+      <div class="control-copy">
+        <label id="autolike-label" class="secondary-title" for="toggle-autolike">
+          Auto Like sebelum scroll
+        </label>
+        <p id="autolike-hint" class="control-desc">
+          Tekan Like otomatis sebelum pindah jika video belum disukai.
+        </p>
+      </div>
+      <button
+        id="toggle-autolike"
+        type="button"
+        class="switch-btn"
+        role="switch"
+        aria-checked="false"
+        aria-labelledby="autolike-label"
+        disabled
+      >
+        <span class="switch-track" aria-hidden="true">
+          <span class="switch-thumb"></span>
+        </span>
+      </button>
+    </section>
+
+    <section class="platforms-section" aria-labelledby="platforms-heading">
+      <div class="section-head">
+        <h2 id="platforms-heading" class="section-title">Platform aktif</h2>
+        <span id="platforms-summary" class="section-note">Memuat</span>
+      </div>
+
+      <div class="platform-list">
+        <div class="platform-row">
+          <div class="platform-info">
+            <span class="platform-logo" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24">
+                <rect x="2" y="4.5" width="20" height="15" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2" />
+                <polygon points="10,9 16,12 10,15" fill="#FFFFFF" />
+              </svg>
+            </span>
+            <div class="platform-text">
+              <label id="youtube-label" class="platform-name" for="toggle-youtube">
+                YouTube Shorts
+              </label>
+            </div>
+          </div>
+          <button
+            id="toggle-youtube"
+            type="button"
+            class="switch-btn"
+            role="switch"
+            aria-checked="false"
+            aria-labelledby="youtube-label"
+            disabled
+          >
+            <span class="switch-track" aria-hidden="true">
+              <span class="switch-thumb"></span>
+            </span>
+          </button>
+        </div>
+
+        <div class="platform-row">
+          <div class="platform-info">
+            <span class="platform-logo" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24">
+                <path
+                  d="M14.2 8.2H16.5V4.8H13.6C10.8 4.8 9.4 6.5 9.4 9.2V11.2H7V14.4H9.4V20.2H12.9V14.4H15.8L16.3 11.2H12.9V9.5C12.9 8.6 13.3 8.2 14.2 8.2Z"
+                  fill="#FFFFFF"
+                />
+              </svg>
+            </span>
+            <div class="platform-text">
+              <label id="facebook-label" class="platform-name" for="toggle-facebook">
+                Facebook Reels
+              </label>
+            </div>
+          </div>
+          <button
+            id="toggle-facebook"
+            type="button"
+            class="switch-btn"
+            role="switch"
+            aria-checked="false"
+            aria-labelledby="facebook-label"
+            disabled
+          >
+            <span class="switch-track" aria-hidden="true">
+              <span class="switch-thumb"></span>
+            </span>
+          </button>
+        </div>
+
+        <div class="platform-row">
+          <div class="platform-info">
+            <span class="platform-logo" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="12" cy="12" r="4" fill="none" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="17.2" cy="6.8" r="1.2" fill="#FFFFFF" />
+              </svg>
+            </span>
+            <div class="platform-text">
+              <label id="instagram-label" class="platform-name" for="toggle-instagram">
+                Instagram Reels
+              </label>
+            </div>
+          </div>
+          <button
+            id="toggle-instagram"
+            type="button"
+            class="switch-btn"
+            role="switch"
+            aria-checked="false"
+            aria-labelledby="instagram-label"
+            disabled
+          >
+            <span class="switch-track" aria-hidden="true">
+              <span class="switch-thumb"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer id="status-panel" class="status-panel" aria-live="polite">
+      <p id="status-message" class="status-message">
+        Memeriksa status tab aktif...
+      </p>
+      <div id="status-actions" class="status-actions" hidden>
+        <button id="status-action-btn" type="button" class="action-btn"></button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../shared/settings.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
